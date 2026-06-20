@@ -21,7 +21,7 @@ import java.util.Random;
 public class TestData {
     private static final String ALPHABET = "abcdefghijklmnopqrstuvwxyz ";
     private static final String NUMBERS = "0123456789";
-    private static final Integer COUNT = 25000;
+    private static final Integer COUNT = 10;
     private static final Integer WORKLOG_COUNT = 20;
 
 

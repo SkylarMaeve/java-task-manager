@@ -1,26 +1,25 @@
-# PV168 Project: MIB-Task-Manager
+# Task-Manager
 
+Authors:
+| Role | Person |
+|----------------|--------------------------------------------------------|
+|Team Lead | [Vladimír Borek](https://is.muni.cz/auth/osoba/536583) |
+|Member | [Marcel Nadzam](https://is.muni.cz/auth/osoba/536407) |
+|Member | [Maroš Pavlík](https://is.muni.cz/auth/osoba/536589) |
+|Member | [Nikol Otáhalová](https://is.muni.cz/auth/osoba/536358)|
+
+Subject: PV168 Java
+
+Personal responsibility: Front-end, design style, export and import of data
 
 A desktop application for employees to keep track of their tasks.
 
-## Team Information
+Screenshots:
 
-| Seminar Group | Team |
-|---------------|------|
-| PV168/03      | 6    |
+![Login screen](image-4.png)
 
-### Members
+![Main Task screen](image-1.png)
 
-| Role           | Person                                                 |
-|----------------|--------------------------------------------------------|
-|Team Lead       | [Vladimír Borek](https://is.muni.cz/auth/osoba/536583) |
-|Member          | [Marcel Nadzam](https://is.muni.cz/auth/osoba/536407)  |
-|Member          | [Maroš Pavlík](https://is.muni.cz/auth/osoba/536589)   |
-|Member          | [Nikol Otáhalů](https://is.muni.cz/auth/osoba/536358)         |
+![Add new Task menu](image.png)
 
-### Evaluators
-
-| Role           | Person                                                   |
-|----------------|----------------------------------------------------------|
-|PM              | [Jitka Viceníková](https://is.muni.cz/auth/osoba/493352) |
-|Technical Coach | [Tomáš Neugebauer](https://is.muni.cz/auth/osoba/557626) |
+![Tak details menu](image-3.png)
